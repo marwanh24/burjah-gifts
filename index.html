@@ -103,6 +103,7 @@ function normalizePhone(raw){
   if(d.startsWith('00966')) d=d.slice(2);
   if(d.startsWith('966')) d='0'+d.slice(3);
   if(d.length===9 && d.startsWith('5')) d='0'+d;
+  if(d.length===10 && d.startsWith('5')) d='0'+d;
   return d;
 }
 function validPhone(p){ return /^05\d{8}$/.test(p); }
