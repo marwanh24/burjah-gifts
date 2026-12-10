@@ -110,7 +110,7 @@ function validPhone(p){ return /^05\d{8}$/.test(p); }
 
 function fmtTime(ts){
   const d=new Date(ts);
-  return d.toLocaleString('ar-SA',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'});
+  return d.toLocaleString('ar-SA-u-ca-gregory',{hour:'2-digit',minute:'2-digit',day:'2-digit',month:'2-digit'});
 }
 
 function render(){
